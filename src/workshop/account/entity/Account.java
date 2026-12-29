@@ -6,5 +6,23 @@ public class Account {
 	//계좌번호
 	private String acctId;
 	//잔액
-	private String balance;
+	private int balance;
+	
+	//getter, setter method
+	public String getCustId() {
+		return custId;
+	}
+	public void setCustId(String custId) {
+		this.custId = custId;
+	}
+	public String getAcctId() {
+		return acctId;
+	}
+	public void setAcctId(String acctId) {
+		this.acctId = acctId;
+	}
+	public int getBalance() {
+		return balance;
+	}
+	
 }
