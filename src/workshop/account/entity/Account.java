@@ -16,7 +16,6 @@ public class Account extends Object {
 	
 	//생성자 중복정의 (overloaded constructor)
 	public Account(String custId, String acctId, int balance) {
-		super();
 		this.custId = custId;
 		this.acctId = acctId;
 		this.balance = balance;
@@ -38,7 +37,6 @@ public class Account extends Object {
 	public int getBalance() {
 		return balance;
 	}
-	
 	//입금
 	public void deposit(int amount) {
 		//this.balance = this balance +amount;
@@ -48,6 +46,13 @@ public class Account extends Object {
 	public void withdraw(int amount ) {
 		this.balance -= amount ;
 		}
+	//Object 부모 클래스가 상속해준 toString() 매서드를 재정의(overriding)하기
+
+
+	@Override
+	public String toString() {
+		return "Account [custId=" + custId + ", acctId=" + acctId + ", balance=" + balance + "]";
+	}
 
 	}
 	
