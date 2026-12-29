@@ -1,6 +1,6 @@
 package workshop.account.entity;
 
-public class Account {
+public class Account extends Object {
 	//고객번호
 	private String custId;
 	//계좌번호
@@ -13,6 +13,15 @@ public class Account {
 		System.out.println(this.getClass().getName() + "기본생성자 호출됨");
 	}
 	
+	
+	//생성자 중복정의 (overloaded constructor)
+	public Account(String custId, String acctId, int balance) {
+		super();
+		this.custId = custId;
+		this.acctId = acctId;
+		this.balance = balance;
+	}
+
 	//getter, setter method
 	public String getCustId() {
 		return custId;
